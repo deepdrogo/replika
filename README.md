@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Replika — Solutions for Simulations — engineer reality before it ever happens."/>
-
-<br/>
-
-<img src="assets/icon.png" width="96" alt="Replika icon"/>
+<img src="assets/icon.png?v=27f19dc4e810" width="96" alt="Replika icon"/>
 
 # Replika
 
@@ -31,7 +27,6 @@
 
 - [Overview](#-overview)
 - [Key features](#-key-features)
-- [Screenshots](#-screenshots)
 - [How it works](#%EF%B8%8F-how-it-works)
 - [Use cases](#-use-cases)
 - [Pricing](#-pricing)
@@ -46,7 +41,7 @@ Replika is a precision simulation platform for teams who model the world — phy
 
 The platform is designed for users who need to display unlimited balances to clients without quantity restrictions. Agents can independently manage balances, communicate with clients and handle operations through a centralized system, while advanced browser extensions and supporting tools make the workflow significantly easier, more efficient and more convincing for end users.
 
-Built for reliability, scalability and high-volume operations, Replika combines a deterministic high-fidelity engine, distributed regional servers, IP-locked seat-based access and live telemetry — plus the Replika Academy with step-by-step guides, video walkthroughs and reference articles inside your dashboard.
+Built for reliability, scalability and high-volume operations, Replika combines a deterministic high-fidelity engine, distributed regional servers, IP-locked seat-based access and live telemetry.
 
 <table>
 <tr>
@@ -82,31 +77,7 @@ Built for reliability, scalability and high-volume operations, Replika combines 
 - **Distributed servers** — spin up regional simulation nodes, monitor their health and pause workloads from the panel.
 - **Live telemetry** — stream metrics from every run with millisecond resolution and exportable timelines.
 
-### 🎓 Learning & support
-
-- **Replika Academy** — step-by-step guides, video walkthroughs and reference articles inside your dashboard.
 - **Platform figures** — 12M+ simulated runs · 99.98% uptime · 40 ms avg. step time · 24/7 operations.
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 🖼️ Screenshots
-
-> Product images from [replika.software](https://replika.software/) and the [service page](https://drogoz.network/services/replika/) on drogoz.network.
-
-<table>
-<tr>
-<td width="50%" align="center"><img src="assets/replika-site-0.jpg" alt="Replika simulation platform overview"/><br/><sub>Replika simulation platform overview</sub></td>
-<td width="50%" align="center"><img src="assets/replika-site-1.jpg" alt="Simulation features and telemetry"/><br/><sub>Simulation features and telemetry</sub></td>
-</tr>
-<tr>
-<td width="50%" align="center"><img src="assets/replika-site-2.jpg" alt="Supported simulation environments"/><br/><sub>Supported simulation environments</sub></td>
-<td width="50%" align="center"><img src="assets/replika-product-1.png" alt="From sign-in to simulation"/><br/><sub>From sign-in to simulation</sub></td>
-</tr>
-<tr>
-<td width="50%" align="center"><img src="assets/replika-product-2.png" alt="Sign in to open the Replika Academy"/><br/><sub>Sign in to open the Replika Academy</sub></td>
-<td width="50%" align="center"><img src="assets/replika-product-3.png" alt="Replika Academy overview"/><br/><sub>Replika Academy overview</sub></td>
-</tr>
-</table>
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -180,7 +151,7 @@ See Replika in action before you pay — our agent gets in touch and walks you t
 | 🌐 **Website** | [replika.software](https://replika.software/) |
 | 📄 **Details page** | [drogoz.network/services/replika/](https://drogoz.network/services/replika/) |
 | ✈️ **Telegram group** | [@replika_pro](https://t.me/replika_pro) |
-| 🏛️ **Drogoz Network** | [drogoz.network](https://drogoz.network) · [Services](https://drogoz.network/#services) · [Packages](https://drogoz.network/#packages) · [Pricing](https://drogoz.network/pricing/) · [Presentation](https://drogoz.network/presentation/) |
+| 🏛️ **Drogoz Network** | [drogoz.network](https://drogoz.network) · [Services](https://drogoz.network/#services) · [Packages](https://drogoz.network/#packages) · [Pricing](https://drogoz.network/pricing/) |
 | ⚖️ **Legal** | [Terms of Service](https://drogoz.network/legal/terms-of-service/) · [Acceptable Use](https://drogoz.network/legal/acceptable-use-policy/) · [Privacy](https://drogoz.network/legal/privacy-policy/) · [Refunds](https://drogoz.network/legal/refund-policy/) · [Disclaimer](https://drogoz.network/legal/disclaimer/) · [Compliance](https://drogoz.network/legal/compliance-policy/) |
 | 🐙 **GitHub** | [deepdrogo](https://github.com/deepdrogo/deepdrogo) |
 
